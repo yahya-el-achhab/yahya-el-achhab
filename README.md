@@ -16,7 +16,7 @@ Je me forme en parallèle à la **cybersécurité** pour sécuriser les système
 J'ai commencé le parcours **Pre Security** sur TryHackMe en décembre 2026 et je documente ma progression chaque semaine ici :
 👉 **[tryhackme-journey](https://github.com/yahelachhab128-commits/tryhackme-journey)**
 
-[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/yahelachhab128.png)](https://tryhackme.com/p/yahelachhab128)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Pre%20Security-212C42?logo=tryhackme&logoColor=white)](https://tryhackme.com/p/yahelachhab128)
 
 ### 📂 Projets
 - Supervision industrielle centralisée (Modbus/KNX, capteurs, IHM, pilotage à distance)
